@@ -22,6 +22,9 @@ export default function Home() {
             Commencer
           </button>
         </Link>
+        <p className="text-sm text-gray-500 py-2">
+          Solution développée par Mohamed RAHMANI
+        </p>
       </div>
       <div className="w-1/2 h-full md:flex justify-center items-center p-10 hidden">
         <Image
